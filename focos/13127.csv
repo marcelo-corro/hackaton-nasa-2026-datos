@@ -15,3 +15,4 @@ fecha,hora_utc,lat,lon,sensor,satelite,confianza,frp,tipo
 2025-12-03,0537,-33.4199,-70.6457,VIIRS,NOAA20,nominal,1.0,0
 2025-12-12,1832,-33.4064,-70.6456,VIIRS,NOAA20,nominal,3.6,0
 2025-12-16,1836,-33.4042,-70.644,VIIRS,SNPP,baja,5.7,0
+2026-11-29,1838,-33.4043,-70.6524,VIIRS,NOAA20,nominal,3.5,0
