@@ -22630,3 +22630,4 @@ fecha,hora_utc,lat,lon,sensor,satelite,confianza,frp,tipo
 2026-11-12,1855,-37.8775,-72.094,VIIRS,NOAA20,nominal,12.7,0
 2026-11-13,0618,-37.8761,-72.0976,VIIRS,NOAA20,nominal,0.7,0
 2026-11-13,0618,-37.8721,-72.0969,VIIRS,NOAA20,nominal,0.4,0
+2026-12-01,1800,-37.7139,-72.2364,VIIRS,NOAA20,nominal,4.1,0
