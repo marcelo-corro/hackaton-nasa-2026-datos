@@ -1,46 +1,46 @@
 {
   "contrato": "0.9",
   "ejemplo": false,
-  "calculado_utc": "2026-12-06T11:26:54Z",
-  "valido_para": "2026-12-07",
+  "calculado_utc": "2026-12-07T11:24:59Z",
+  "valido_para": "2026-12-08",
   "horizonte_horas": 24,
   "modelo": "hgb_firms_clima_pronostico_v4",
   "items": [
     {
       "region_id": "01101",
       "prob_foco": 0.01,
-      "percentil": 86.2,
+      "percentil": 86.3,
       "nivel": "bajo"
     },
     {
       "region_id": "01107",
       "prob_foco": 0.016,
-      "percentil": 48.4,
+      "percentil": 68.7,
       "nivel": "bajo"
     },
     {
       "region_id": "01401",
-      "prob_foco": 0.026,
-      "percentil": 97.7,
+      "prob_foco": 0.024,
+      "percentil": 93.3,
       "nivel": "bajo"
     },
     {
       "region_id": "01402",
       "prob_foco": 0.009,
-      "percentil": 71.4,
+      "percentil": 71.2,
       "nivel": "bajo"
     },
     {
       "region_id": "01403",
-      "prob_foco": 0.05,
-      "percentil": 93.8,
+      "prob_foco": 0.046,
+      "percentil": 86.5,
       "nivel": "medio"
     },
     {
       "region_id": "01404",
-      "prob_foco": 0.041,
-      "percentil": 98.4,
-      "nivel": "medio"
+      "prob_foco": 0.039,
+      "percentil": 98.2,
+      "nivel": "bajo"
     },
     {
       "region_id": "01405",
@@ -50,50 +50,50 @@
     },
     {
       "region_id": "02101",
-      "prob_foco": 0.039,
-      "percentil": 41.7,
-      "nivel": "bajo"
+      "prob_foco": 0.041,
+      "percentil": 57.0,
+      "nivel": "medio"
     },
     {
       "region_id": "02102",
-      "prob_foco": 0.005,
-      "percentil": 12.2,
+      "prob_foco": 0.01,
+      "percentil": 88.6,
       "nivel": "bajo"
     },
     {
       "region_id": "02103",
       "prob_foco": 0.017,
-      "percentil": 44.3,
+      "percentil": 44.0,
       "nivel": "bajo"
     },
     {
       "region_id": "02104",
       "prob_foco": 0.03,
-      "percentil": 99.2,
+      "percentil": 99.5,
       "nivel": "bajo"
     },
     {
       "region_id": "02201",
-      "prob_foco": 0.03,
-      "percentil": 56.5,
+      "prob_foco": 0.032,
+      "percentil": 66.8,
       "nivel": "bajo"
     },
     {
       "region_id": "02202",
-      "prob_foco": 0.001,
-      "percentil": 20.8,
+      "prob_foco": 0.002,
+      "percentil": 38.6,
       "nivel": "bajo"
     },
     {
       "region_id": "02203",
-      "prob_foco": 0.025,
-      "percentil": 48.4,
+      "prob_foco": 0.024,
+      "percentil": 42.0,
       "nivel": "bajo"
     },
     {
       "region_id": "02301",
       "prob_foco": 0.009,
-      "percentil": 55.2,
+      "percentil": 70.5,
       "nivel": "bajo"
     },
     {
@@ -104,68 +104,68 @@
     },
     {
       "region_id": "03101",
-      "prob_foco": 0.03,
-      "percentil": 22.4,
+      "prob_foco": 0.017,
+      "percentil": 0.3,
       "nivel": "bajo"
     },
     {
       "region_id": "03102",
       "prob_foco": 0.011,
-      "percentil": 90.9,
+      "percentil": 90.7,
       "nivel": "bajo"
     },
     {
       "region_id": "03103",
-      "prob_foco": 0.05,
-      "percentil": 98.2,
-      "nivel": "medio"
+      "prob_foco": 0.022,
+      "percentil": 15.8,
+      "nivel": "bajo"
     },
     {
       "region_id": "03201",
-      "prob_foco": 0.032,
-      "percentil": 91.1,
+      "prob_foco": 0.019,
+      "percentil": 33.7,
       "nivel": "bajo"
     },
     {
       "region_id": "03202",
-      "prob_foco": 0.022,
-      "percentil": 34.4,
+      "prob_foco": 0.017,
+      "percentil": 8.3,
       "nivel": "bajo"
     },
     {
       "region_id": "03301",
-      "prob_foco": 0.017,
-      "percentil": 13.5,
+      "prob_foco": 0.016,
+      "percentil": 8.3,
       "nivel": "bajo"
     },
     {
       "region_id": "03302",
-      "prob_foco": 0.005,
+      "prob_foco": 0.003,
       "percentil": 0.0,
       "nivel": "bajo"
     },
     {
       "region_id": "03303",
       "prob_foco": 0.007,
-      "percentil": 24.5,
+      "percentil": 24.6,
       "nivel": "bajo"
     },
     {
       "region_id": "03304",
-      "prob_foco": 0.003,
-      "percentil": 8.3,
+      "prob_foco": 0.009,
+      "percentil": 59.3,
       "nivel": "bajo"
     },
     {
       "region_id": "04101",
       "prob_foco": 0.014,
-      "percentil": 11.7,
+      "percentil": 11.9,
       "nivel": "bajo"
     },
     {
       "region_id": "04102",
       "prob_foco": 0.009,
-      "percentil": 56.0,
+      "percentil": 37.3,
       "nivel": "bajo"
     },
     {
@@ -176,20 +176,20 @@
     },
     {
       "region_id": "04104",
-      "prob_foco": 0.009,
-      "percentil": 2.1,
+      "prob_foco": 0.016,
+      "percentil": 31.3,
       "nivel": "bajo"
     },
     {
       "region_id": "04105",
       "prob_foco": 0.001,
-      "percentil": 0.0,
+      "percentil": 0.3,
       "nivel": "bajo"
     },
     {
       "region_id": "04106",
-      "prob_foco": 0.005,
-      "percentil": 0.5,
+      "prob_foco": 0.003,
+      "percentil": 0.0,
       "nivel": "bajo"
     },
     {
@@ -200,308 +200,308 @@
     },
     {
       "region_id": "04202",
-      "prob_foco": 0.002,
-      "percentil": 1.0,
+      "prob_foco": 0.005,
+      "percentil": 46.9,
       "nivel": "bajo"
     },
     {
       "region_id": "04203",
-      "prob_foco": 0.01,
-      "percentil": 2.3,
+      "prob_foco": 0.012,
+      "percentil": 16.8,
       "nivel": "bajo"
     },
     {
       "region_id": "04204",
-      "prob_foco": 0.002,
-      "percentil": 0.3,
+      "prob_foco": 0.005,
+      "percentil": 3.1,
       "nivel": "bajo"
     },
     {
       "region_id": "04301",
-      "prob_foco": 0.048,
-      "percentil": 4.4,
+      "prob_foco": 0.046,
+      "percentil": 3.9,
       "nivel": "medio"
     },
     {
       "region_id": "04302",
-      "prob_foco": 0.005,
-      "percentil": 4.7,
+      "prob_foco": 0.007,
+      "percentil": 11.7,
       "nivel": "bajo"
     },
     {
       "region_id": "04303",
-      "prob_foco": 0.005,
-      "percentil": 2.9,
+      "prob_foco": 0.004,
+      "percentil": 1.8,
       "nivel": "bajo"
     },
     {
       "region_id": "04304",
-      "prob_foco": 0.009,
-      "percentil": 7.8,
+      "prob_foco": 0.011,
+      "percentil": 44.6,
       "nivel": "bajo"
     },
     {
       "region_id": "04305",
-      "prob_foco": 0.004,
-      "percentil": 3.4,
+      "prob_foco": 0.005,
+      "percentil": 13.0,
       "nivel": "bajo"
     },
     {
       "region_id": "05101",
-      "prob_foco": 0.009,
-      "percentil": 19.5,
+      "prob_foco": 0.011,
+      "percentil": 31.9,
       "nivel": "bajo"
     },
     {
       "region_id": "05102",
-      "prob_foco": 0.026,
-      "percentil": 17.2,
+      "prob_foco": 0.022,
+      "percentil": 7.8,
       "nivel": "bajo"
     },
     {
       "region_id": "05103",
       "prob_foco": 0.001,
-      "percentil": 24.0,
+      "percentil": 24.1,
       "nivel": "bajo"
     },
     {
       "region_id": "05104",
       "prob_foco": 0.0,
-      "percentil": 28.9,
+      "percentil": 29.0,
       "nivel": "bajo"
     },
     {
       "region_id": "05105",
       "prob_foco": 0.003,
-      "percentil": 7.3,
+      "percentil": 7.5,
       "nivel": "bajo"
     },
     {
       "region_id": "05107",
       "prob_foco": 0.003,
-      "percentil": 6.0,
+      "percentil": 6.2,
       "nivel": "bajo"
     },
     {
       "region_id": "05109",
       "prob_foco": 0.009,
-      "percentil": 17.2,
+      "percentil": 17.4,
       "nivel": "bajo"
     },
     {
       "region_id": "05201",
-      "prob_foco": 0.005,
-      "percentil": 16.4,
+      "prob_foco": 0.001,
+      "percentil": 0.5,
       "nivel": "bajo"
     },
     {
       "region_id": "05301",
       "prob_foco": 0.001,
-      "percentil": 1.3,
+      "percentil": 1.6,
       "nivel": "bajo"
     },
     {
       "region_id": "05302",
-      "prob_foco": 0.005,
-      "percentil": 18.0,
+      "prob_foco": 0.007,
+      "percentil": 41.5,
       "nivel": "bajo"
     },
     {
       "region_id": "05303",
-      "prob_foco": 0.004,
-      "percentil": 3.4,
+      "prob_foco": 0.002,
+      "percentil": 1.3,
       "nivel": "bajo"
     },
     {
       "region_id": "05304",
-      "prob_foco": 0.003,
-      "percentil": 1.0,
+      "prob_foco": 0.004,
+      "percentil": 1.3,
       "nivel": "bajo"
     },
     {
       "region_id": "05401",
-      "prob_foco": 0.009,
-      "percentil": 2.9,
+      "prob_foco": 0.011,
+      "percentil": 15.3,
       "nivel": "bajo"
     },
     {
       "region_id": "05402",
       "prob_foco": 0.009,
-      "percentil": 2.6,
+      "percentil": 3.1,
       "nivel": "bajo"
     },
     {
       "region_id": "05403",
-      "prob_foco": 0.007,
-      "percentil": 80.5,
+      "prob_foco": 0.003,
+      "percentil": 39.9,
       "nivel": "bajo"
     },
     {
       "region_id": "05404",
       "prob_foco": 0.002,
-      "percentil": 1.0,
+      "percentil": 2.6,
       "nivel": "bajo"
     },
     {
       "region_id": "05405",
       "prob_foco": 0.003,
-      "percentil": 20.6,
+      "percentil": 20.7,
       "nivel": "bajo"
     },
     {
       "region_id": "05501",
-      "prob_foco": 0.016,
-      "percentil": 17.2,
+      "prob_foco": 0.019,
+      "percentil": 23.1,
       "nivel": "bajo"
     },
     {
       "region_id": "05502",
-      "prob_foco": 0.005,
-      "percentil": 8.1,
+      "prob_foco": 0.003,
+      "percentil": 1.6,
       "nivel": "bajo"
     },
     {
       "region_id": "05503",
-      "prob_foco": 0.011,
-      "percentil": 3.1,
+      "prob_foco": 0.014,
+      "percentil": 7.3,
       "nivel": "bajo"
     },
     {
       "region_id": "05504",
       "prob_foco": 0.003,
-      "percentil": 16.9,
+      "percentil": 10.9,
       "nivel": "bajo"
     },
     {
       "region_id": "05506",
       "prob_foco": 0.016,
-      "percentil": 16.4,
+      "percentil": 16.6,
       "nivel": "bajo"
     },
     {
       "region_id": "05601",
-      "prob_foco": 0.017,
-      "percentil": 12.0,
+      "prob_foco": 0.024,
+      "percentil": 23.6,
       "nivel": "bajo"
     },
     {
       "region_id": "05602",
       "prob_foco": 0.005,
-      "percentil": 54.4,
+      "percentil": 49.2,
       "nivel": "bajo"
     },
     {
       "region_id": "05603",
-      "prob_foco": 0.009,
-      "percentil": 3.4,
+      "prob_foco": 0.014,
+      "percentil": 20.5,
       "nivel": "bajo"
     },
     {
       "region_id": "05604",
-      "prob_foco": 0.004,
-      "percentil": 30.2,
+      "prob_foco": 0.003,
+      "percentil": 27.5,
       "nivel": "bajo"
     },
     {
       "region_id": "05605",
       "prob_foco": 0.005,
-      "percentil": 49.2,
+      "percentil": 49.5,
       "nivel": "bajo"
     },
     {
       "region_id": "05606",
       "prob_foco": 0.009,
-      "percentil": 15.4,
+      "percentil": 15.3,
       "nivel": "bajo"
     },
     {
       "region_id": "05701",
-      "prob_foco": 0.011,
-      "percentil": 9.6,
+      "prob_foco": 0.01,
+      "percentil": 4.9,
       "nivel": "bajo"
     },
     {
       "region_id": "05702",
-      "prob_foco": 0.009,
-      "percentil": 9.4,
+      "prob_foco": 0.005,
+      "percentil": 0.5,
       "nivel": "bajo"
     },
     {
       "region_id": "05703",
-      "prob_foco": 0.011,
-      "percentil": 2.3,
+      "prob_foco": 0.012,
+      "percentil": 3.1,
       "nivel": "bajo"
     },
     {
       "region_id": "05704",
       "prob_foco": 0.01,
-      "percentil": 1.3,
+      "percentil": 1.8,
       "nivel": "bajo"
     },
     {
       "region_id": "05705",
       "prob_foco": 0.002,
-      "percentil": 1.3,
+      "percentil": 2.1,
       "nivel": "bajo"
     },
     {
       "region_id": "05706",
       "prob_foco": 0.009,
-      "percentil": 30.2,
+      "percentil": 30.6,
       "nivel": "bajo"
     },
     {
       "region_id": "05801",
-      "prob_foco": 0.011,
-      "percentil": 6.0,
+      "prob_foco": 0.014,
+      "percentil": 11.4,
       "nivel": "bajo"
     },
     {
       "region_id": "05802",
-      "prob_foco": 0.016,
-      "percentil": 9.6,
+      "prob_foco": 0.022,
+      "percentil": 24.1,
       "nivel": "bajo"
     },
     {
       "region_id": "05803",
-      "prob_foco": 0.016,
-      "percentil": 30.2,
+      "prob_foco": 0.025,
+      "percentil": 67.4,
       "nivel": "bajo"
     },
     {
       "region_id": "05804",
-      "prob_foco": 0.011,
-      "percentil": 5.2,
+      "prob_foco": 0.016,
+      "percentil": 14.8,
       "nivel": "bajo"
     },
     {
       "region_id": "06101",
-      "prob_foco": 0.009,
-      "percentil": 0.3,
+      "prob_foco": 0.005,
+      "percentil": 0.0,
       "nivel": "bajo"
     },
     {
       "region_id": "06102",
-      "prob_foco": 0.014,
-      "percentil": 0.3,
+      "prob_foco": 0.019,
+      "percentil": 2.3,
       "nivel": "bajo"
     },
     {
       "region_id": "06103",
-      "prob_foco": 0.007,
-      "percentil": 3.6,
+      "prob_foco": 0.009,
+      "percentil": 7.0,
       "nivel": "bajo"
     },
     {
       "region_id": "06104",
-      "prob_foco": 0.016,
-      "percentil": 6.8,
+      "prob_foco": 0.014,
+      "percentil": 4.4,
       "nivel": "bajo"
     },
     {
       "region_id": "06105",
-      "prob_foco": 0.003,
-      "percentil": 1.6,
+      "prob_foco": 0.009,
+      "percentil": 9.1,
       "nivel": "bajo"
     },
     {
@@ -513,295 +513,295 @@
     {
       "region_id": "06107",
       "prob_foco": 0.039,
-      "percentil": 20.3,
+      "percentil": 20.2,
       "nivel": "bajo"
     },
     {
       "region_id": "06108",
       "prob_foco": 0.002,
-      "percentil": 1.3,
+      "percentil": 0.3,
       "nivel": "bajo"
     },
     {
       "region_id": "06109",
-      "prob_foco": 0.005,
-      "percentil": 0.8,
+      "prob_foco": 0.016,
+      "percentil": 10.4,
       "nivel": "bajo"
     },
     {
       "region_id": "06110",
-      "prob_foco": 0.003,
-      "percentil": 1.0,
+      "prob_foco": 0.005,
+      "percentil": 1.8,
       "nivel": "bajo"
     },
     {
       "region_id": "06111",
       "prob_foco": 0.001,
-      "percentil": 0.8,
+      "percentil": 0.3,
       "nivel": "bajo"
     },
     {
       "region_id": "06112",
-      "prob_foco": 0.01,
-      "percentil": 13.5,
+      "prob_foco": 0.009,
+      "percentil": 3.4,
       "nivel": "bajo"
     },
     {
       "region_id": "06113",
-      "prob_foco": 0.023,
-      "percentil": 22.1,
+      "prob_foco": 0.016,
+      "percentil": 5.2,
       "nivel": "bajo"
     },
     {
       "region_id": "06114",
-      "prob_foco": 0.016,
-      "percentil": 43.2,
+      "prob_foco": 0.011,
+      "percentil": 21.2,
       "nivel": "bajo"
     },
     {
       "region_id": "06115",
-      "prob_foco": 0.011,
-      "percentil": 1.6,
+      "prob_foco": 0.01,
+      "percentil": 2.1,
       "nivel": "bajo"
     },
     {
       "region_id": "06116",
-      "prob_foco": 0.009,
-      "percentil": 1.6,
+      "prob_foco": 0.011,
+      "percentil": 3.1,
       "nivel": "bajo"
     },
     {
       "region_id": "06117",
-      "prob_foco": 0.022,
-      "percentil": 6.0,
+      "prob_foco": 0.025,
+      "percentil": 9.1,
       "nivel": "bajo"
     },
     {
       "region_id": "06201",
       "prob_foco": 0.009,
-      "percentil": 17.7,
+      "percentil": 17.6,
       "nivel": "bajo"
     },
     {
       "region_id": "06202",
       "prob_foco": 0.016,
-      "percentil": 61.5,
+      "percentil": 61.4,
       "nivel": "bajo"
     },
     {
       "region_id": "06203",
-      "prob_foco": 0.019,
-      "percentil": 55.2,
+      "prob_foco": 0.024,
+      "percentil": 70.5,
       "nivel": "bajo"
     },
     {
       "region_id": "06204",
-      "prob_foco": 0.041,
-      "percentil": 62.8,
+      "prob_foco": 0.046,
+      "percentil": 72.5,
       "nivel": "medio"
     },
     {
       "region_id": "06205",
-      "prob_foco": 0.009,
-      "percentil": 61.7,
+      "prob_foco": 0.005,
+      "percentil": 33.2,
       "nivel": "bajo"
     },
     {
       "region_id": "06206",
-      "prob_foco": 0.014,
-      "percentil": 15.9,
+      "prob_foco": 0.017,
+      "percentil": 40.4,
       "nivel": "bajo"
     },
     {
       "region_id": "06301",
-      "prob_foco": 0.01,
-      "percentil": 1.0,
+      "prob_foco": 0.007,
+      "percentil": 0.8,
       "nivel": "bajo"
     },
     {
       "region_id": "06302",
-      "prob_foco": 0.017,
-      "percentil": 39.1,
+      "prob_foco": 0.016,
+      "percentil": 34.2,
       "nivel": "bajo"
     },
     {
       "region_id": "06303",
       "prob_foco": 0.019,
-      "percentil": 9.6,
+      "percentil": 10.1,
       "nivel": "bajo"
     },
     {
       "region_id": "06304",
       "prob_foco": 0.011,
-      "percentil": 14.1,
+      "percentil": 14.5,
       "nivel": "bajo"
     },
     {
       "region_id": "06305",
       "prob_foco": 0.016,
-      "percentil": 7.3,
+      "percentil": 7.8,
       "nivel": "bajo"
     },
     {
       "region_id": "06306",
       "prob_foco": 0.016,
-      "percentil": 26.3,
+      "percentil": 18.9,
       "nivel": "bajo"
     },
     {
       "region_id": "06307",
-      "prob_foco": 0.019,
-      "percentil": 25.8,
+      "prob_foco": 0.022,
+      "percentil": 37.3,
       "nivel": "bajo"
     },
     {
       "region_id": "06308",
-      "prob_foco": 0.014,
-      "percentil": 47.4,
+      "prob_foco": 0.01,
+      "percentil": 24.6,
       "nivel": "bajo"
     },
     {
       "region_id": "06309",
-      "prob_foco": 0.01,
-      "percentil": 35.4,
+      "prob_foco": 0.009,
+      "percentil": 13.7,
       "nivel": "bajo"
     },
     {
       "region_id": "06310",
-      "prob_foco": 0.026,
-      "percentil": 26.3,
+      "prob_foco": 0.019,
+      "percentil": 8.5,
       "nivel": "bajo"
     },
     {
       "region_id": "07101",
-      "prob_foco": 0.026,
-      "percentil": 23.2,
+      "prob_foco": 0.022,
+      "percentil": 11.1,
       "nivel": "bajo"
     },
     {
       "region_id": "07102",
-      "prob_foco": 0.011,
-      "percentil": 22.4,
+      "prob_foco": 0.01,
+      "percentil": 17.9,
       "nivel": "bajo"
     },
     {
       "region_id": "07103",
-      "prob_foco": 0.011,
-      "percentil": 5.2,
+      "prob_foco": 0.022,
+      "percentil": 36.3,
       "nivel": "bajo"
     },
     {
       "region_id": "07104",
       "prob_foco": 0.009,
-      "percentil": 38.3,
+      "percentil": 30.1,
       "nivel": "bajo"
     },
     {
       "region_id": "07105",
-      "prob_foco": 0.026,
-      "percentil": 28.4,
+      "prob_foco": 0.016,
+      "percentil": 11.7,
       "nivel": "bajo"
     },
     {
       "region_id": "07106",
-      "prob_foco": 0.022,
-      "percentil": 39.6,
+      "prob_foco": 0.016,
+      "percentil": 10.6,
       "nivel": "bajo"
     },
     {
       "region_id": "07107",
-      "prob_foco": 0.019,
-      "percentil": 52.3,
+      "prob_foco": 0.016,
+      "percentil": 29.5,
       "nivel": "bajo"
     },
     {
       "region_id": "07108",
-      "prob_foco": 0.007,
-      "percentil": 1.0,
+      "prob_foco": 0.014,
+      "percentil": 11.7,
       "nivel": "bajo"
     },
     {
       "region_id": "07109",
       "prob_foco": 0.009,
-      "percentil": 1.0,
+      "percentil": 1.6,
       "nivel": "bajo"
     },
     {
       "region_id": "07110",
       "prob_foco": 0.026,
-      "percentil": 29.9,
+      "percentil": 30.3,
       "nivel": "bajo"
     },
     {
       "region_id": "07201",
-      "prob_foco": 0.03,
-      "percentil": 45.8,
+      "prob_foco": 0.026,
+      "percentil": 27.7,
       "nivel": "bajo"
     },
     {
       "region_id": "07202",
-      "prob_foco": 0.009,
-      "percentil": 15.4,
+      "prob_foco": 0.003,
+      "percentil": 4.4,
       "nivel": "bajo"
     },
     {
       "region_id": "07203",
-      "prob_foco": 0.009,
-      "percentil": 14.3,
+      "prob_foco": 0.007,
+      "percentil": 11.9,
       "nivel": "bajo"
     },
     {
       "region_id": "07301",
-      "prob_foco": 0.032,
-      "percentil": 2.1,
+      "prob_foco": 0.03,
+      "percentil": 2.3,
       "nivel": "bajo"
     },
     {
       "region_id": "07302",
-      "prob_foco": 0.01,
-      "percentil": 18.0,
+      "prob_foco": 0.009,
+      "percentil": 11.9,
       "nivel": "bajo"
     },
     {
       "region_id": "07303",
       "prob_foco": 0.005,
-      "percentil": 37.8,
+      "percentil": 38.1,
       "nivel": "bajo"
     },
     {
       "region_id": "07304",
-      "prob_foco": 0.009,
-      "percentil": 0.8,
+      "prob_foco": 0.005,
+      "percentil": 0.5,
       "nivel": "bajo"
     },
     {
       "region_id": "07305",
-      "prob_foco": 0.016,
-      "percentil": 18.8,
+      "prob_foco": 0.011,
+      "percentil": 7.3,
       "nivel": "bajo"
     },
     {
       "region_id": "07306",
-      "prob_foco": 0.002,
-      "percentil": 0.3,
+      "prob_foco": 0.005,
+      "percentil": 1.8,
       "nivel": "bajo"
     },
     {
       "region_id": "07307",
-      "prob_foco": 0.019,
-      "percentil": 7.8,
+      "prob_foco": 0.014,
+      "percentil": 3.4,
       "nivel": "bajo"
     },
     {
       "region_id": "07308",
-      "prob_foco": 0.029,
-      "percentil": 16.9,
-      "nivel": "bajo"
+      "prob_foco": 0.046,
+      "percentil": 50.8,
+      "nivel": "medio"
     },
     {
       "region_id": "07309",
-      "prob_foco": 0.009,
-      "percentil": 1.8,
+      "prob_foco": 0.011,
+      "percentil": 16.8,
       "nivel": "bajo"
     },
     {
@@ -818,164 +818,164 @@
     },
     {
       "region_id": "07403",
-      "prob_foco": 0.022,
-      "percentil": 2.9,
+      "prob_foco": 0.03,
+      "percentil": 7.3,
       "nivel": "bajo"
     },
     {
       "region_id": "07404",
-      "prob_foco": 0.016,
-      "percentil": 4.2,
+      "prob_foco": 0.014,
+      "percentil": 2.3,
       "nivel": "bajo"
     },
     {
       "region_id": "07405",
-      "prob_foco": 0.026,
-      "percentil": 10.7,
+      "prob_foco": 0.03,
+      "percentil": 17.6,
       "nivel": "bajo"
     },
     {
       "region_id": "07406",
-      "prob_foco": 0.067,
-      "percentil": 59.9,
+      "prob_foco": 0.05,
+      "percentil": 42.0,
       "nivel": "medio"
     },
     {
       "region_id": "07407",
-      "prob_foco": 0.017,
-      "percentil": 8.1,
+      "prob_foco": 0.022,
+      "percentil": 15.5,
       "nivel": "bajo"
     },
     {
       "region_id": "07408",
-      "prob_foco": 0.017,
-      "percentil": 3.6,
+      "prob_foco": 0.026,
+      "percentil": 8.3,
       "nivel": "bajo"
     },
     {
       "region_id": "08101",
-      "prob_foco": 0.01,
-      "percentil": 26.8,
+      "prob_foco": 0.005,
+      "percentil": 7.0,
       "nivel": "bajo"
     },
     {
       "region_id": "08102",
-      "prob_foco": 0.002,
-      "percentil": 1.3,
+      "prob_foco": 0.003,
+      "percentil": 2.8,
       "nivel": "bajo"
     },
     {
       "region_id": "08103",
-      "prob_foco": 0.002,
-      "percentil": 3.4,
+      "prob_foco": 0.001,
+      "percentil": 1.0,
       "nivel": "bajo"
     },
     {
       "region_id": "08104",
-      "prob_foco": 0.009,
-      "percentil": 9.9,
+      "prob_foco": 0.01,
+      "percentil": 12.4,
       "nivel": "bajo"
     },
     {
       "region_id": "08105",
-      "prob_foco": 0.009,
-      "percentil": 5.2,
+      "prob_foco": 0.016,
+      "percentil": 20.2,
       "nivel": "bajo"
     },
     {
       "region_id": "08106",
       "prob_foco": 0.001,
-      "percentil": 1.3,
+      "percentil": 2.8,
       "nivel": "bajo"
     },
     {
       "region_id": "08107",
-      "prob_foco": 0.005,
-      "percentil": 24.0,
+      "prob_foco": 0.011,
+      "percentil": 54.7,
       "nivel": "bajo"
     },
     {
       "region_id": "08108",
-      "prob_foco": 0.002,
-      "percentil": 1.0,
+      "prob_foco": 0.003,
+      "percentil": 4.1,
       "nivel": "bajo"
     },
     {
       "region_id": "08109",
-      "prob_foco": 0.005,
-      "percentil": 3.6,
+      "prob_foco": 0.009,
+      "percentil": 6.2,
       "nivel": "bajo"
     },
     {
       "region_id": "08110",
-      "prob_foco": 0.002,
-      "percentil": 4.9,
+      "prob_foco": 0.01,
+      "percentil": 26.2,
       "nivel": "bajo"
     },
     {
       "region_id": "08111",
-      "prob_foco": 0.009,
-      "percentil": 15.4,
+      "prob_foco": 0.016,
+      "percentil": 29.8,
       "nivel": "bajo"
     },
     {
       "region_id": "08112",
       "prob_foco": 0.001,
-      "percentil": 2.6,
+      "percentil": 51.8,
       "nivel": "bajo"
     },
     {
       "region_id": "08201",
-      "prob_foco": 0.002,
-      "percentil": 1.8,
+      "prob_foco": 0.003,
+      "percentil": 2.8,
       "nivel": "bajo"
     },
     {
       "region_id": "08202",
-      "prob_foco": 0.002,
-      "percentil": 0.5,
+      "prob_foco": 0.009,
+      "percentil": 1.8,
       "nivel": "bajo"
     },
     {
       "region_id": "08203",
-      "prob_foco": 0.01,
-      "percentil": 1.0,
+      "prob_foco": 0.009,
+      "percentil": 0.5,
       "nivel": "bajo"
     },
     {
       "region_id": "08204",
-      "prob_foco": 0.003,
-      "percentil": 0.8,
+      "prob_foco": 0.002,
+      "percentil": 0.3,
       "nivel": "bajo"
     },
     {
       "region_id": "08205",
-      "prob_foco": 0.002,
-      "percentil": 0.8,
+      "prob_foco": 0.009,
+      "percentil": 2.6,
       "nivel": "bajo"
     },
     {
       "region_id": "08206",
-      "prob_foco": 0.001,
-      "percentil": 0.8,
+      "prob_foco": 0.005,
+      "percentil": 2.1,
       "nivel": "bajo"
     },
     {
       "region_id": "08207",
-      "prob_foco": 0.009,
-      "percentil": 1.0,
+      "prob_foco": 0.016,
+      "percentil": 2.3,
       "nivel": "bajo"
     },
     {
       "region_id": "08301",
-      "prob_foco": 0.093,
-      "percentil": 34.4,
+      "prob_foco": 0.085,
+      "percentil": 18.7,
       "nivel": "medio"
     },
     {
       "region_id": "08302",
       "prob_foco": 0.002,
-      "percentil": 1.8,
+      "percentil": 1.6,
       "nivel": "bajo"
     },
     {
@@ -986,20 +986,20 @@
     },
     {
       "region_id": "08304",
-      "prob_foco": 0.005,
-      "percentil": 2.1,
+      "prob_foco": 0.016,
+      "percentil": 11.4,
       "nivel": "bajo"
     },
     {
       "region_id": "08305",
-      "prob_foco": 0.026,
-      "percentil": 4.2,
-      "nivel": "bajo"
+      "prob_foco": 0.046,
+      "percentil": 10.9,
+      "nivel": "medio"
     },
     {
       "region_id": "08306",
-      "prob_foco": 0.007,
-      "percentil": 3.6,
+      "prob_foco": 0.014,
+      "percentil": 13.7,
       "nivel": "bajo"
     },
     {
@@ -1010,20 +1010,20 @@
     },
     {
       "region_id": "08308",
-      "prob_foco": 0.003,
-      "percentil": 2.1,
+      "prob_foco": 0.01,
+      "percentil": 11.9,
       "nivel": "bajo"
     },
     {
       "region_id": "08309",
-      "prob_foco": 0.007,
-      "percentil": 6.0,
+      "prob_foco": 0.011,
+      "percentil": 17.6,
       "nivel": "bajo"
     },
     {
       "region_id": "08310",
-      "prob_foco": 0.001,
-      "percentil": 0.5,
+      "prob_foco": 0.002,
+      "percentil": 7.3,
       "nivel": "bajo"
     },
     {
@@ -1034,80 +1034,80 @@
     },
     {
       "region_id": "08312",
-      "prob_foco": 0.003,
-      "percentil": 1.0,
+      "prob_foco": 0.007,
+      "percentil": 3.9,
       "nivel": "bajo"
     },
     {
       "region_id": "08313",
       "prob_foco": 0.01,
-      "percentil": 6.8,
+      "percentil": 6.7,
       "nivel": "bajo"
     },
     {
       "region_id": "08314",
-      "prob_foco": 0.002,
-      "percentil": 1.0,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09101",
-      "prob_foco": 0.004,
+      "prob_foco": 0.001,
       "percentil": 1.6,
       "nivel": "bajo"
     },
     {
+      "region_id": "09101",
+      "prob_foco": 0.016,
+      "percentil": 9.6,
+      "nivel": "bajo"
+    },
+    {
       "region_id": "09102",
-      "prob_foco": 0.022,
-      "percentil": 6.5,
+      "prob_foco": 0.002,
+      "percentil": 0.0,
       "nivel": "bajo"
     },
     {
       "region_id": "09103",
-      "prob_foco": 0.002,
-      "percentil": 3.1,
+      "prob_foco": 0.005,
+      "percentil": 4.7,
       "nivel": "bajo"
     },
     {
       "region_id": "09104",
       "prob_foco": 0.001,
-      "percentil": 1.3,
+      "percentil": 1.6,
       "nivel": "bajo"
     },
     {
       "region_id": "09105",
-      "prob_foco": 0.001,
-      "percentil": 0.8,
+      "prob_foco": 0.002,
+      "percentil": 3.4,
       "nivel": "bajo"
     },
     {
       "region_id": "09106",
-      "prob_foco": 0.011,
-      "percentil": 1.6,
+      "prob_foco": 0.026,
+      "percentil": 4.4,
       "nivel": "bajo"
     },
     {
       "region_id": "09107",
       "prob_foco": 0.002,
-      "percentil": 3.1,
+      "percentil": 4.1,
       "nivel": "bajo"
     },
     {
       "region_id": "09108",
-      "prob_foco": 0.016,
-      "percentil": 4.2,
+      "prob_foco": 0.039,
+      "percentil": 14.0,
       "nivel": "bajo"
     },
     {
       "region_id": "09109",
-      "prob_foco": 0.001,
-      "percentil": 0.8,
+      "prob_foco": 0.002,
+      "percentil": 3.4,
       "nivel": "bajo"
     },
     {
       "region_id": "09110",
       "prob_foco": 0.001,
-      "percentil": 2.9,
+      "percentil": 6.2,
       "nivel": "bajo"
     },
     {
@@ -1118,362 +1118,362 @@
     },
     {
       "region_id": "09112",
-      "prob_foco": 0.001,
-      "percentil": 0.3,
+      "prob_foco": 0.002,
+      "percentil": 2.1,
       "nivel": "bajo"
     },
     {
       "region_id": "09113",
-      "prob_foco": 0.005,
-      "percentil": 2.6,
+      "prob_foco": 0.01,
+      "percentil": 5.4,
       "nivel": "bajo"
     },
     {
       "region_id": "09114",
       "prob_foco": 0.001,
-      "percentil": 0.8,
+      "percentil": 1.0,
       "nivel": "bajo"
     },
     {
       "region_id": "09115",
       "prob_foco": 0.001,
-      "percentil": 1.8,
+      "percentil": 2.1,
       "nivel": "bajo"
     },
     {
       "region_id": "09116",
-      "prob_foco": 0.01,
-      "percentil": 9.1,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09117",
-      "prob_foco": 0.005,
-      "percentil": 4.7,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09118",
-      "prob_foco": 0.001,
-      "percentil": 0.8,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09119",
-      "prob_foco": 0.001,
-      "percentil": 0.8,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09120",
-      "prob_foco": 0.001,
-      "percentil": 0.8,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09121",
-      "prob_foco": 0.009,
-      "percentil": 3.9,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09201",
-      "prob_foco": 0.052,
-      "percentil": 51.0,
-      "nivel": "medio"
-    },
-    {
-      "region_id": "09202",
-      "prob_foco": 0.039,
-      "percentil": 4.4,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09203",
-      "prob_foco": 0.002,
-      "percentil": 3.1,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09204",
-      "prob_foco": 0.039,
-      "percentil": 7.8,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09205",
-      "prob_foco": 0.016,
-      "percentil": 26.3,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09206",
-      "prob_foco": 0.005,
-      "percentil": 4.2,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09207",
-      "prob_foco": 0.002,
-      "percentil": 0.0,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09208",
-      "prob_foco": 0.009,
-      "percentil": 4.7,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09209",
-      "prob_foco": 0.016,
-      "percentil": 25.8,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09210",
-      "prob_foco": 0.022,
-      "percentil": 4.2,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "09211",
-      "prob_foco": 0.019,
-      "percentil": 4.7,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10101",
-      "prob_foco": 0.001,
-      "percentil": 0.8,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10102",
-      "prob_foco": 0.001,
-      "percentil": 0.5,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10103",
-      "prob_foco": 0.0,
-      "percentil": 0.3,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10104",
-      "prob_foco": 0.016,
-      "percentil": 28.9,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10105",
-      "prob_foco": 0.003,
-      "percentil": 4.4,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10106",
-      "prob_foco": 0.016,
-      "percentil": 32.3,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10107",
-      "prob_foco": 0.003,
-      "percentil": 4.4,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10108",
-      "prob_foco": 0.002,
-      "percentil": 6.0,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10109",
-      "prob_foco": 0.0,
-      "percentil": 0.0,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10201",
-      "prob_foco": 0.004,
-      "percentil": 19.8,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10202",
-      "prob_foco": 0.003,
-      "percentil": 18.5,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10203",
-      "prob_foco": 0.016,
-      "percentil": 47.1,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10204",
-      "prob_foco": 0.016,
-      "percentil": 62.0,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10205",
-      "prob_foco": 0.001,
-      "percentil": 4.2,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10206",
-      "prob_foco": 0.001,
-      "percentil": 70.1,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10207",
-      "prob_foco": 0.005,
-      "percentil": 19.0,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10208",
-      "prob_foco": 0.002,
-      "percentil": 12.5,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10209",
-      "prob_foco": 0.009,
-      "percentil": 34.4,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10210",
-      "prob_foco": 0.002,
-      "percentil": 25.8,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10301",
-      "prob_foco": 0.019,
-      "percentil": 13.8,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10302",
-      "prob_foco": 0.0,
-      "percentil": 0.0,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10303",
-      "prob_foco": 0.026,
-      "percentil": 31.2,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "10304",
       "prob_foco": 0.001,
       "percentil": 1.0,
       "nivel": "bajo"
     },
     {
-      "region_id": "10305",
+      "region_id": "09117",
+      "prob_foco": 0.001,
+      "percentil": 0.8,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09118",
+      "prob_foco": 0.001,
+      "percentil": 1.0,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09119",
+      "prob_foco": 0.002,
+      "percentil": 2.3,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09120",
+      "prob_foco": 0.001,
+      "percentil": 1.0,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09121",
+      "prob_foco": 0.017,
+      "percentil": 11.7,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09201",
+      "prob_foco": 0.026,
+      "percentil": 14.2,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09202",
+      "prob_foco": 0.041,
+      "percentil": 5.4,
+      "nivel": "medio"
+    },
+    {
+      "region_id": "09203",
+      "prob_foco": 0.001,
+      "percentil": 1.3,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09204",
+      "prob_foco": 0.016,
+      "percentil": 2.3,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09205",
       "prob_foco": 0.009,
-      "percentil": 12.0,
+      "percentil": 11.1,
       "nivel": "bajo"
     },
     {
-      "region_id": "10306",
-      "prob_foco": 0.005,
-      "percentil": 15.6,
+      "region_id": "09206",
+      "prob_foco": 0.009,
+      "percentil": 6.2,
       "nivel": "bajo"
     },
     {
-      "region_id": "10307",
-      "prob_foco": 0.019,
-      "percentil": 31.0,
+      "region_id": "09207",
+      "prob_foco": 0.01,
+      "percentil": 2.1,
       "nivel": "bajo"
     },
     {
-      "region_id": "10401",
+      "region_id": "09208",
+      "prob_foco": 0.01,
+      "percentil": 5.4,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09209",
+      "prob_foco": 0.022,
+      "percentil": 61.9,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09210",
+      "prob_foco": 0.016,
+      "percentil": 2.6,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "09211",
+      "prob_foco": 0.011,
+      "percentil": 2.1,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10101",
       "prob_foco": 0.001,
-      "percentil": 9.4,
+      "percentil": 1.0,
       "nivel": "bajo"
     },
     {
-      "region_id": "10402",
+      "region_id": "10102",
       "prob_foco": 0.001,
-      "percentil": 3.9,
+      "percentil": 0.8,
       "nivel": "bajo"
     },
     {
-      "region_id": "10403",
+      "region_id": "10103",
       "prob_foco": 0.0,
-      "percentil": 0.0,
+      "percentil": 0.5,
       "nivel": "bajo"
     },
     {
-      "region_id": "10404",
+      "region_id": "10104",
       "prob_foco": 0.003,
-      "percentil": 18.8,
+      "percentil": 9.1,
       "nivel": "bajo"
     },
     {
-      "region_id": "11101",
+      "region_id": "10105",
+      "prob_foco": 0.003,
+      "percentil": 4.9,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10106",
+      "prob_foco": 0.002,
+      "percentil": 4.7,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10107",
+      "prob_foco": 0.002,
+      "percentil": 3.6,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10108",
+      "prob_foco": 0.002,
+      "percentil": 5.4,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10109",
       "prob_foco": 0.001,
       "percentil": 0.3,
       "nivel": "bajo"
     },
     {
-      "region_id": "11102",
-      "prob_foco": 0.001,
-      "percentil": 11.5,
+      "region_id": "10201",
+      "prob_foco": 0.0,
+      "percentil": 0.0,
       "nivel": "bajo"
     },
     {
-      "region_id": "11201",
-      "prob_foco": 0.005,
-      "percentil": 46.9,
+      "region_id": "10202",
+      "prob_foco": 0.002,
+      "percentil": 7.8,
       "nivel": "bajo"
     },
     {
-      "region_id": "11202",
+      "region_id": "10203",
       "prob_foco": 0.001,
       "percentil": 4.7,
       "nivel": "bajo"
     },
     {
-      "region_id": "11203",
+      "region_id": "10204",
       "prob_foco": 0.001,
-      "percentil": 58.6,
+      "percentil": 8.8,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10205",
+      "prob_foco": 0.001,
+      "percentil": 4.1,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10206",
+      "prob_foco": 0.001,
+      "percentil": 42.0,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10207",
+      "prob_foco": 0.002,
+      "percentil": 13.7,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10208",
+      "prob_foco": 0.001,
+      "percentil": 2.1,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10209",
+      "prob_foco": 0.002,
+      "percentil": 11.7,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10210",
+      "prob_foco": 0.001,
+      "percentil": 7.8,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10301",
+      "prob_foco": 0.016,
+      "percentil": 9.3,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10302",
+      "prob_foco": 0.001,
+      "percentil": 1.8,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10303",
+      "prob_foco": 0.019,
+      "percentil": 22.3,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10304",
+      "prob_foco": 0.003,
+      "percentil": 4.7,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10305",
+      "prob_foco": 0.005,
+      "percentil": 6.5,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10306",
+      "prob_foco": 0.005,
+      "percentil": 15.5,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10307",
+      "prob_foco": 0.022,
+      "percentil": 36.8,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10401",
+      "prob_foco": 0.001,
+      "percentil": 9.6,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10402",
+      "prob_foco": 0.001,
+      "percentil": 4.1,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10403",
+      "prob_foco": 0.0,
+      "percentil": 0.3,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "10404",
+      "prob_foco": 0.004,
+      "percentil": 21.2,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "11101",
+      "prob_foco": 0.001,
+      "percentil": 0.5,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "11102",
+      "prob_foco": 0.001,
+      "percentil": 11.9,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "11201",
+      "prob_foco": 0.0,
+      "percentil": 1.0,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "11202",
+      "prob_foco": 0.0,
+      "percentil": 1.8,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "11203",
+      "prob_foco": 0.0,
+      "percentil": 11.4,
       "nivel": "bajo"
     },
     {
       "region_id": "11301",
-      "prob_foco": 0.009,
-      "percentil": 74.5,
+      "prob_foco": 0.019,
+      "percentil": 92.2,
       "nivel": "bajo"
     },
     {
       "region_id": "11302",
-      "prob_foco": 0.002,
-      "percentil": 43.8,
+      "prob_foco": 0.005,
+      "percentil": 68.1,
       "nivel": "bajo"
     },
     {
       "region_id": "11303",
-      "prob_foco": 0.001,
-      "percentil": 92.4,
+      "prob_foco": 0.0,
+      "percentil": 42.0,
       "nivel": "bajo"
     },
     {
       "region_id": "11401",
-      "prob_foco": 0.009,
-      "percentil": 80.2,
+      "prob_foco": 0.004,
+      "percentil": 47.9,
       "nivel": "bajo"
     },
     {
@@ -1484,8 +1484,8 @@
     },
     {
       "region_id": "12101",
-      "prob_foco": 0.002,
-      "percentil": 73.4,
+      "prob_foco": 0.001,
+      "percentil": 22.3,
       "nivel": "bajo"
     },
     {
@@ -1496,14 +1496,14 @@
     },
     {
       "region_id": "12103",
-      "prob_foco": 0.001,
-      "percentil": 88.0,
+      "prob_foco": 0.0,
+      "percentil": 33.4,
       "nivel": "bajo"
     },
     {
       "region_id": "12104",
-      "prob_foco": 0.016,
-      "percentil": 78.4,
+      "prob_foco": 0.026,
+      "percentil": 88.6,
       "nivel": "bajo"
     },
     {
@@ -1514,38 +1514,38 @@
     },
     {
       "region_id": "12301",
-      "prob_foco": 0.019,
-      "percentil": 89.8,
+      "prob_foco": 0.026,
+      "percentil": 93.0,
       "nivel": "bajo"
     },
     {
       "region_id": "12302",
-      "prob_foco": 0.121,
-      "percentil": 96.9,
-      "nivel": "alto"
+      "prob_foco": 0.05,
+      "percentil": 67.9,
+      "nivel": "medio"
     },
     {
       "region_id": "12303",
-      "prob_foco": 0.001,
-      "percentil": 48.7,
+      "prob_foco": 0.002,
+      "percentil": 91.7,
       "nivel": "bajo"
     },
     {
       "region_id": "12401",
-      "prob_foco": 0.001,
-      "percentil": 66.1,
+      "prob_foco": 0.0,
+      "percentil": 17.9,
       "nivel": "bajo"
     },
     {
       "region_id": "12402",
-      "prob_foco": 0.003,
-      "percentil": 98.7,
+      "prob_foco": 0.001,
+      "percentil": 62.4,
       "nivel": "bajo"
     },
     {
       "region_id": "13101",
       "prob_foco": 0.001,
-      "percentil": 20.8,
+      "percentil": 21.0,
       "nivel": "bajo"
     },
     {
@@ -1557,37 +1557,37 @@
     {
       "region_id": "13103",
       "prob_foco": 0.002,
-      "percentil": 2.3,
+      "percentil": 9.3,
       "nivel": "bajo"
     },
     {
       "region_id": "13104",
       "prob_foco": 0.001,
-      "percentil": 56.8,
+      "percentil": 56.7,
       "nivel": "bajo"
     },
     {
       "region_id": "13105",
-      "prob_foco": 0.001,
-      "percentil": 8.3,
+      "prob_foco": 0.002,
+      "percentil": 16.6,
       "nivel": "bajo"
     },
     {
       "region_id": "13106",
       "prob_foco": 0.003,
-      "percentil": 16.4,
+      "percentil": 16.6,
       "nivel": "bajo"
     },
     {
       "region_id": "13107",
       "prob_foco": 0.002,
-      "percentil": 17.4,
+      "percentil": 38.3,
       "nivel": "bajo"
     },
     {
       "region_id": "13108",
       "prob_foco": 0.001,
-      "percentil": 56.5,
+      "percentil": 56.7,
       "nivel": "bajo"
     },
     {
@@ -1598,32 +1598,32 @@
     },
     {
       "region_id": "13110",
-      "prob_foco": 0.005,
-      "percentil": 14.6,
+      "prob_foco": 0.002,
+      "percentil": 3.1,
       "nivel": "bajo"
     },
     {
       "region_id": "13111",
       "prob_foco": 0.001,
-      "percentil": 17.7,
+      "percentil": 17.9,
       "nivel": "bajo"
     },
     {
       "region_id": "13112",
-      "prob_foco": 0.017,
-      "percentil": 7.6,
+      "prob_foco": 0.011,
+      "percentil": 1.3,
       "nivel": "bajo"
     },
     {
       "region_id": "13113",
       "prob_foco": 0.0,
-      "percentil": 2.9,
+      "percentil": 3.1,
       "nivel": "bajo"
     },
     {
       "region_id": "13114",
       "prob_foco": 0.001,
-      "percentil": 4.9,
+      "percentil": 5.2,
       "nivel": "bajo"
     },
     {
@@ -1635,7 +1635,7 @@
     {
       "region_id": "13116",
       "prob_foco": 0.002,
-      "percentil": 17.7,
+      "percentil": 18.1,
       "nivel": "bajo"
     },
     {
@@ -1652,14 +1652,14 @@
     },
     {
       "region_id": "13119",
-      "prob_foco": 0.026,
-      "percentil": 27.3,
+      "prob_foco": 0.024,
+      "percentil": 14.5,
       "nivel": "bajo"
     },
     {
       "region_id": "13120",
       "prob_foco": 0.0,
-      "percentil": 2.9,
+      "percentil": 3.1,
       "nivel": "bajo"
     },
     {
@@ -1671,31 +1671,31 @@
     {
       "region_id": "13122",
       "prob_foco": 0.001,
-      "percentil": 10.7,
+      "percentil": 10.9,
       "nivel": "bajo"
     },
     {
       "region_id": "13123",
       "prob_foco": 0.001,
-      "percentil": 56.0,
+      "percentil": 56.2,
       "nivel": "bajo"
     },
     {
       "region_id": "13124",
-      "prob_foco": 0.016,
-      "percentil": 2.3,
+      "prob_foco": 0.026,
+      "percentil": 30.1,
       "nivel": "bajo"
     },
     {
       "region_id": "13125",
-      "prob_foco": 0.005,
-      "percentil": 0.3,
+      "prob_foco": 0.009,
+      "percentil": 2.6,
       "nivel": "bajo"
     },
     {
       "region_id": "13126",
       "prob_foco": 0.001,
-      "percentil": 56.0,
+      "percentil": 56.2,
       "nivel": "bajo"
     },
     {
@@ -1706,8 +1706,8 @@
     },
     {
       "region_id": "13128",
-      "prob_foco": 0.005,
-      "percentil": 3.4,
+      "prob_foco": 0.007,
+      "percentil": 6.0,
       "nivel": "bajo"
     },
     {
@@ -1725,55 +1725,55 @@
     {
       "region_id": "13131",
       "prob_foco": 0.001,
-      "percentil": 7.8,
+      "percentil": 8.0,
       "nivel": "bajo"
     },
     {
       "region_id": "13132",
       "prob_foco": 0.001,
-      "percentil": 7.6,
+      "percentil": 7.5,
       "nivel": "bajo"
     },
     {
       "region_id": "13201",
-      "prob_foco": 0.009,
-      "percentil": 3.1,
+      "prob_foco": 0.007,
+      "percentil": 2.3,
       "nivel": "bajo"
     },
     {
       "region_id": "13202",
-      "prob_foco": 0.004,
-      "percentil": 1.6,
+      "prob_foco": 0.005,
+      "percentil": 2.1,
       "nivel": "bajo"
     },
     {
       "region_id": "13203",
-      "prob_foco": 0.002,
-      "percentil": 1.3,
+      "prob_foco": 0.001,
+      "percentil": 0.8,
       "nivel": "bajo"
     },
     {
       "region_id": "13301",
-      "prob_foco": 0.026,
-      "percentil": 5.2,
-      "nivel": "bajo"
+      "prob_foco": 0.041,
+      "percentil": 23.1,
+      "nivel": "medio"
     },
     {
       "region_id": "13302",
-      "prob_foco": 0.046,
-      "percentil": 19.8,
+      "prob_foco": 0.041,
+      "percentil": 12.2,
       "nivel": "medio"
     },
     {
       "region_id": "13303",
-      "prob_foco": 0.009,
-      "percentil": 0.0,
+      "prob_foco": 0.022,
+      "percentil": 3.1,
       "nivel": "bajo"
     },
     {
       "region_id": "13401",
-      "prob_foco": 0.019,
-      "percentil": 6.0,
+      "prob_foco": 0.016,
+      "percentil": 2.1,
       "nivel": "bajo"
     },
     {
@@ -1785,127 +1785,127 @@
     {
       "region_id": "13403",
       "prob_foco": 0.016,
-      "percentil": 16.1,
+      "percentil": 10.1,
       "nivel": "bajo"
     },
     {
       "region_id": "13404",
       "prob_foco": 0.067,
-      "percentil": 21.6,
+      "percentil": 21.8,
       "nivel": "medio"
     },
     {
       "region_id": "13501",
-      "prob_foco": 0.041,
-      "percentil": 2.6,
+      "prob_foco": 0.046,
+      "percentil": 4.4,
       "nivel": "medio"
     },
     {
       "region_id": "13502",
-      "prob_foco": 0.017,
-      "percentil": 10.9,
+      "prob_foco": 0.024,
+      "percentil": 23.8,
       "nivel": "bajo"
     },
     {
       "region_id": "13503",
-      "prob_foco": 0.016,
-      "percentil": 12.0,
+      "prob_foco": 0.014,
+      "percentil": 6.0,
       "nivel": "bajo"
     },
     {
       "region_id": "13504",
-      "prob_foco": 0.019,
-      "percentil": 14.1,
+      "prob_foco": 0.016,
+      "percentil": 5.2,
       "nivel": "bajo"
     },
     {
       "region_id": "13505",
-      "prob_foco": 0.039,
-      "percentil": 2.9,
-      "nivel": "bajo"
+      "prob_foco": 0.046,
+      "percentil": 10.1,
+      "nivel": "medio"
     },
     {
       "region_id": "13601",
-      "prob_foco": 0.022,
-      "percentil": 6.8,
+      "prob_foco": 0.024,
+      "percentil": 9.6,
       "nivel": "bajo"
     },
     {
       "region_id": "13602",
-      "prob_foco": 0.016,
-      "percentil": 8.9,
+      "prob_foco": 0.017,
+      "percentil": 16.3,
       "nivel": "bajo"
     },
     {
       "region_id": "13603",
-      "prob_foco": 0.022,
-      "percentil": 4.4,
+      "prob_foco": 0.026,
+      "percentil": 9.8,
       "nivel": "bajo"
     },
     {
       "region_id": "13604",
       "prob_foco": 0.026,
-      "percentil": 11.5,
+      "percentil": 11.7,
       "nivel": "bajo"
     },
     {
       "region_id": "13605",
-      "prob_foco": 0.016,
-      "percentil": 8.1,
+      "prob_foco": 0.014,
+      "percentil": 5.2,
       "nivel": "bajo"
     },
     {
       "region_id": "14101",
-      "prob_foco": 0.002,
-      "percentil": 4.7,
+      "prob_foco": 0.001,
+      "percentil": 0.3,
       "nivel": "bajo"
     },
     {
       "region_id": "14102",
-      "prob_foco": 0.0,
-      "percentil": 0.0,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "14103",
-      "prob_foco": 0.001,
-      "percentil": 0.5,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "14104",
-      "prob_foco": 0.001,
-      "percentil": 1.3,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "14105",
-      "prob_foco": 0.002,
-      "percentil": 4.2,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "14106",
-      "prob_foco": 0.007,
-      "percentil": 10.4,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "14107",
-      "prob_foco": 0.009,
-      "percentil": 7.3,
-      "nivel": "bajo"
-    },
-    {
-      "region_id": "14108",
       "prob_foco": 0.001,
       "percentil": 1.0,
       "nivel": "bajo"
     },
     {
-      "region_id": "14201",
+      "region_id": "14103",
       "prob_foco": 0.002,
-      "percentil": 2.9,
+      "percentil": 4.4,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "14104",
+      "prob_foco": 0.002,
+      "percentil": 3.9,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "14105",
+      "prob_foco": 0.001,
+      "percentil": 2.8,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "14106",
+      "prob_foco": 0.002,
+      "percentil": 3.1,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "14107",
+      "prob_foco": 0.002,
+      "percentil": 3.4,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "14108",
+      "prob_foco": 0.001,
+      "percentil": 1.8,
+      "nivel": "bajo"
+    },
+    {
+      "region_id": "14201",
+      "prob_foco": 0.005,
+      "percentil": 5.2,
       "nivel": "bajo"
     },
     {
@@ -1917,13 +1917,13 @@
     {
       "region_id": "14203",
       "prob_foco": 0.001,
-      "percentil": 1.6,
+      "percentil": 1.8,
       "nivel": "bajo"
     },
     {
       "region_id": "14204",
-      "prob_foco": 0.002,
-      "percentil": 2.3,
+      "prob_foco": 0.005,
+      "percentil": 7.3,
       "nivel": "bajo"
     },
     {
@@ -1934,146 +1934,146 @@
     },
     {
       "region_id": "15102",
-      "prob_foco": 0.039,
-      "percentil": 94.8,
+      "prob_foco": 0.023,
+      "percentil": 53.4,
       "nivel": "bajo"
     },
     {
       "region_id": "15201",
-      "prob_foco": 0.009,
-      "percentil": 10.9,
+      "prob_foco": 0.017,
+      "percentil": 49.5,
       "nivel": "bajo"
     },
     {
       "region_id": "15202",
-      "prob_foco": 0.009,
-      "percentil": 68.2,
+      "prob_foco": 0.014,
+      "percentil": 91.5,
       "nivel": "bajo"
     },
     {
       "region_id": "16101",
-      "prob_foco": 0.025,
-      "percentil": 7.3,
+      "prob_foco": 0.026,
+      "percentil": 11.7,
       "nivel": "bajo"
     },
     {
       "region_id": "16102",
       "prob_foco": 0.011,
-      "percentil": 8.1,
+      "percentil": 8.3,
       "nivel": "bajo"
     },
     {
       "region_id": "16103",
       "prob_foco": 0.016,
-      "percentil": 13.8,
+      "percentil": 10.9,
       "nivel": "bajo"
     },
     {
       "region_id": "16104",
       "prob_foco": 0.009,
-      "percentil": 5.7,
+      "percentil": 6.2,
       "nivel": "bajo"
     },
     {
       "region_id": "16105",
       "prob_foco": 0.009,
-      "percentil": 14.6,
+      "percentil": 11.9,
       "nivel": "bajo"
     },
     {
       "region_id": "16106",
-      "prob_foco": 0.002,
-      "percentil": 0.8,
+      "prob_foco": 0.011,
+      "percentil": 8.8,
       "nivel": "bajo"
     },
     {
       "region_id": "16107",
       "prob_foco": 0.009,
-      "percentil": 10.2,
+      "percentil": 10.4,
       "nivel": "bajo"
     },
     {
       "region_id": "16108",
-      "prob_foco": 0.009,
-      "percentil": 7.8,
+      "prob_foco": 0.005,
+      "percentil": 2.6,
       "nivel": "bajo"
     },
     {
       "region_id": "16109",
-      "prob_foco": 0.016,
-      "percentil": 18.5,
+      "prob_foco": 0.011,
+      "percentil": 9.1,
       "nivel": "bajo"
     },
     {
       "region_id": "16201",
-      "prob_foco": 0.016,
-      "percentil": 38.3,
+      "prob_foco": 0.014,
+      "percentil": 25.9,
       "nivel": "bajo"
     },
     {
       "region_id": "16202",
-      "prob_foco": 0.002,
-      "percentil": 0.0,
+      "prob_foco": 0.009,
+      "percentil": 13.2,
       "nivel": "bajo"
     },
     {
       "region_id": "16203",
-      "prob_foco": 0.005,
-      "percentil": 5.5,
+      "prob_foco": 0.009,
+      "percentil": 9.8,
       "nivel": "bajo"
     },
     {
       "region_id": "16204",
-      "prob_foco": 0.011,
-      "percentil": 31.2,
+      "prob_foco": 0.009,
+      "percentil": 19.7,
       "nivel": "bajo"
     },
     {
       "region_id": "16205",
       "prob_foco": 0.007,
-      "percentil": 55.2,
+      "percentil": 54.9,
       "nivel": "bajo"
     },
     {
       "region_id": "16206",
       "prob_foco": 0.009,
-      "percentil": 25.0,
+      "percentil": 25.1,
       "nivel": "bajo"
     },
     {
       "region_id": "16207",
       "prob_foco": 0.005,
-      "percentil": 7.8,
+      "percentil": 12.2,
       "nivel": "bajo"
     },
     {
       "region_id": "16301",
-      "prob_foco": 0.03,
-      "percentil": 29.4,
+      "prob_foco": 0.029,
+      "percentil": 23.1,
       "nivel": "bajo"
     },
     {
       "region_id": "16302",
-      "prob_foco": 0.001,
-      "percentil": 0.3,
+      "prob_foco": 0.003,
+      "percentil": 1.6,
       "nivel": "bajo"
     },
     {
       "region_id": "16303",
       "prob_foco": 0.016,
-      "percentil": 18.2,
+      "percentil": 18.7,
       "nivel": "bajo"
     },
     {
       "region_id": "16304",
-      "prob_foco": 0.002,
-      "percentil": 1.6,
+      "prob_foco": 0.007,
+      "percentil": 3.4,
       "nivel": "bajo"
     },
     {
       "region_id": "16305",
-      "prob_foco": 0.016,
-      "percentil": 36.7,
+      "prob_foco": 0.011,
+      "percentil": 15.8,
       "nivel": "bajo"
     }
   ]
