@@ -1,7 +1,7 @@
 {
   "contrato": "0.9",
   "ejemplo": false,
-  "generado_utc": "2026-12-07T11:24:56Z",
+  "generado_utc": "2026-12-08T00:36:08Z",
   "periodo": {
     "desde": "2000-11",
     "hasta": "2025-12"
@@ -437,7 +437,7 @@
       "fuente": "Open-Meteo",
       "desde": "2026-11-17",
       "hasta": "2026-12-10",
-      "emitido_utc": "2026-12-07T11:22:23Z"
+      "emitido_utc": "2026-12-08T00:32:35Z"
     },
     "prueba_nueva": {
       "desde": "2026-01-02",
