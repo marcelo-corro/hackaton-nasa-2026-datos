@@ -1219,3 +1219,4 @@ fecha,hora_utc,lat,lon,sensor,satelite,confianza,frp,tipo
 2026-08-29,0504,-52.8799,-68.8604,VIIRS,NOAA20,nominal,1.6,0
 2026-08-29,1857,-52.8804,-68.859,VIIRS,NOAA20,nominal,3.0,0
 2026-10-21,1904,-52.7832,-69.714,VIIRS,NOAA20,nominal,4.1,0
+2026-12-18,0346,-52.8754,-68.8576,VIIRS,NOAA20,nominal,1.7,0
