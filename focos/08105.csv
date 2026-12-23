@@ -5676,3 +5676,4 @@ fecha,hora_utc,lat,lon,sensor,satelite,confianza,frp,tipo
 2026-11-20,1806,-36.9966,-72.7886,VIIRS,NOAA20,nominal,7.9,0
 2026-11-20,1946,-36.9954,-72.7924,VIIRS,NOAA20,nominal,9.8,0
 2026-11-25,1810,-36.9679,-72.9296,VIIRS,NOAA20,baja,7.1,0
+2026-12-22,1946,-37.0708,-72.8911,VIIRS,NOAA20,nominal,2.6,0
